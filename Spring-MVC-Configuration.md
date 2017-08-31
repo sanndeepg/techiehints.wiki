@@ -25,7 +25,7 @@ Configuration in web.xml
 >         <servlet-name>Dispatcher</servlet-name>  
 >         <url-pattern>*.page</url-pattern>  
 >     </servlet-mapping>   
-
+>
 >     <servlet-mapping>   
 >         <servlet-name>Dispatcher</servlet-name>   
 >         <url-pattern>*.action</url-pattern>   
