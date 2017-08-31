@@ -11,25 +11,25 @@ urls ending .page, .action will be rendering the pages under /WEB-INF/jsp/
 
 Configuration in web.xml
 
-  ` <servlet>`
-        `<servlet-name>Dispatcher</servlet-name>`
-        `<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>`
-        `<init-param>`
-            `<param-name>contextConfigLocation</param-name>`
-            `<param-value>/WEB-INF/web-dispatcher.xml</param-value>`
-        `</init-param>`
-        `<load-on-startup>1</load-on-startup>`
-    `</servlet>`
+  ` <servlet>`  
+        `<servlet-name>Dispatcher</servlet-name>`  
+        `<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>`  
+        `<init-param>`  
+            `<param-name>contextConfigLocation</param-name>`  
+            `<param-value>/WEB-INF/web-dispatcher.xml</param-value>`  
+        `</init-param>`  
+        `<load-on-startup>1</load-on-startup>`  
+    `</servlet>`  
      
-    `<servlet-mapping>`
-        `<servlet-name>Dispatcher</servlet-name>`
-        `<url-pattern>*.page</url-pattern>`
-    `</servlet-mapping>`
+    `<servlet-mapping>`  
+        `<servlet-name>Dispatcher</servlet-name>`  
+        `<url-pattern>*.page</url-pattern>`  
+    `</servlet-mapping>`   
 
-    `<servlet-mapping>`
-        `<servlet-name>Dispatcher</servlet-name>`
-        `<url-pattern>*.action</url-pattern>`
-    `</servlet-mapping>`
+    `<servlet-mapping>`   
+        `<servlet-name>Dispatcher</servlet-name>`   
+        `<url-pattern>*.action</url-pattern>`   
+    `</servlet-mapping>`   
 
 Example:
 
