@@ -11,7 +11,7 @@ urls ending .page, .action will be rendering the pages under /WEB-INF/jsp/
 
 Configuration in web.xml
 
- >    <servlet>  
+>     <servlet>  
 >         <servlet-name>Dispatcher</servlet-name>  
 >         <servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>  
 >         <init-param>  
