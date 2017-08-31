@@ -2,9 +2,12 @@ Welcome to the techiehints wiki!
 
 Application Environment.
 
-Spring 4.3
-Java 1.8
-Tomcat 8.5
+Spring 4.3  
+
+Java 1.8  
+
+Tomcat 8.5  
+
 
 urls ending .page, .action will be rendering the pages under /WEB-INF/jsp/
 
